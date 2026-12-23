@@ -58,7 +58,7 @@ operations.
 
 - The clean verification worktree merged main through Quantum compaction PRs
   #1306 and #1307 without changing the original task worktree or its `.audit`
-  records. Only `CHAGELOG.md` conflicted; the RoE proposal and merged main
+  records. Only `CHANGELOG.md` conflicted; the RoE proposal and merged main
   entries were retained. A locked focused `operator_api` Cargo test was queued
   through the shared build coordinator on 2026-12-08 KST, but the coordinator
   refused it before compilation because C: had 4.4 GiB free, below the user's

@@ -49,7 +49,7 @@ Clippy command with `-D warnings` exited 0, and Cargo format and diff checks
 exited 0.
 
 After PR #1332 merged as `bcac9651`, this PR merged that main commit without
-rewriting its branch history. The only merge conflict was `CHAGELOG.md`; both
+rewriting its branch history. The only merge conflict was `CHANGELOG.md`; both
 entries were kept and #1332 was marked merged. On the combined source,
 `quantum_local` unit tests passed 4/4, spawned-binary tests passed 2/2, the
 search checkpoint channel tests passed 3/3, and focused Clippy for the library,

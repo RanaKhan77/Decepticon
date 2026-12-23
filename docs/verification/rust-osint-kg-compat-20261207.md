@@ -27,7 +27,7 @@ After C: free space meets the build admission threshold, run focused `kg_compat`
 
 A clean verification worktree merged PR #1285 with remote main
 `75e3f1ddf7b928fa3d05ddd511999d7600badfc8` without force push. Only
-`CHAGELOG.md` conflicted; both proposed entries and the newer merged history
+`CHANGELOG.md` conflicted; both proposed entries and the newer merged history
 were retained. Current-source Rustfmt, locked Cargo metadata without builds,
 and `git diff --check` passed. This does not execute the KG tools.
 

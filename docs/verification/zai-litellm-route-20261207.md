@@ -26,7 +26,7 @@ The changed Decepticon LiteLLM image has been rebuilt and exercised through the 
 
 A clean verification worktree merged PR #1291 with remote main
 `75e3f1ddf7b928fa3d05ddd511999d7600badfc8` without rewriting the PR.
-Only `CHAGELOG.md` conflicted; both the newer main entries and the proposed
+Only `CHANGELOG.md` conflicted; both the newer main entries and the proposed
 Z.AI entry are retained. On the combined source, catalog generation remained
 clean, all 12 catalog tests passed, all 238 model-factory tests passed, and
 all 327 dynamic LiteLLM config tests passed. Ruff check and format check

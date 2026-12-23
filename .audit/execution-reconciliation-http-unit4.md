@@ -160,7 +160,7 @@ intent. No request-time environment read is allowed.
 - no retirement, reapproval generation, resource deletion or stale recovery;
 - no caller-supplied image, endpoint, workspace, sandbox name, policy or token;
 - no reuse of the legacy path-derived provisioning resolver;
-- no `CHAGELOG.md` edit in this feature PR. The merged metadata is synchronized
+- no `CHANGELOG.md` edit in this feature PR. The merged metadata is synchronized
   mechanically in a separate reviewed PR.
 
 ## Stale PR mapping

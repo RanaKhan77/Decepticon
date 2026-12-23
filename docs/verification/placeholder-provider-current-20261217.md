@@ -86,7 +86,7 @@ The PR branch was rebased onto `origin/main` `43e2f5ef8336ac7c0e053449c86dbcb933
 
 The focused Rust role-model test was deferred before compilation with coordinator exit 75 because Windows C: had 4.2 GiB free, below its 5 GiB floor. This PR remains draft until that gate runs. The changed model placeholder policy is the prerequisite for the work-owned intake runner; a placeholder value must not claim a pending intake turn as if it were a real route.
 
-This port starts from remote `main` at `5b1cca5c2dbef5227897b6fb59da6e09096ec37b` and was rebased onto `1de0738a200c84faedb4b9333147bcadd0d837a1` after test isolation PR #1496 merged. It carries the provider-validation change from PR #1413 without editing `CHAGELOG.md`. The old branch conflicted only in that generated file. The stock LM Studio URL plus placeholder model still existed on main before this port.
+This port starts from remote `main` at `5b1cca5c2dbef5227897b6fb59da6e09096ec37b` and was rebased onto `1de0738a200c84faedb4b9333147bcadd0d837a1` after test isolation PR #1496 merged. It carries the provider-validation change from PR #1413 without editing `CHANGELOG.md`. The old branch conflicted only in that generated file. The stock LM Studio URL plus placeholder model still existed on main before this port.
 
 The port also aligns the Python, Go, TypeScript, and Rust placeholder predicates for the exact values `na`, `todo`, and `replace_me`. Before this correction, Python rejected them while the launcher, CLI, or Rust runtime could accept them. Each language now has an explicit regression case. The previously failing hosted Ruff format check is addressed on the three named Python files.
 

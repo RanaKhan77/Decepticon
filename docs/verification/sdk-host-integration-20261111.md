@@ -71,4 +71,4 @@ claimed. Re-read the newly published exact-head required checks before normal
 merge. No protection/status bypass, Secret/IAM/provider operation, package
 publication or production deployment.
 
-[CHAGELOG.md](../../CHAGELOG.md)
+[CHANGELOG.md](../../CHANGELOG.md)

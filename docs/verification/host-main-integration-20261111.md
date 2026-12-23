@@ -3,7 +3,7 @@
 For [#1170](https://github.com/BitterSecurity/Decepticon/pull/1170), source
 `895f649ef40ab86e9efa5480b0700e283417b428` combines fetched main
 `fcfc9281e556e4963d578ad895feb75b73c5cf7e` with reviewed PR head
-`2107a90108ef7be10086b360de491c3953e7be10`. Only `CHAGELOG.md` conflicted;
+`2107a90108ef7be10086b360de491c3953e7be10`. Only `CHANGELOG.md` conflicted;
 both histories are preserved. This verification supersedes the old-head gate
 claims for integration purposes; original receipts remain historical evidence.
 [Complete 62-path hashes, commands/evidence hashes and image receipts](host-main-integration-20261111.json).
@@ -88,4 +88,4 @@ compatibility and actual native E2B/desktop/API lifecycle acceptance remain
 under the SaaS release work. Review the other open OSS SDK/objective PRs in
 dependency order before pinning the final SaaS cohort.
 
-[CHAGELOG.md](../../CHAGELOG.md)
+[CHANGELOG.md](../../CHANGELOG.md)

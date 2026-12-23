@@ -14,4 +14,4 @@ The Python OpenShell backend test could not run in the host interpreter because 
 
 The old PR reported live gateway health and SDK admission measurements on its earlier source head. This current-main port still needs a local gateway image build, default admission and reachability checks, and a full sandbox-create handshake before it is ready for review. Podman and rootless Docker paths are also unmeasured here. The shipped gateway templates default to authenticated admission; the launcher persists a loopback-scoped unauthenticated opt-in because the stock stack has no token issuer. That narrows network exposure but does not grant per-engagement authorization. Engagement-specific OpenShell binding remains a separate work boundary.
 
-`make smoke` was not run because it purges Docker volumes on the shared host. The current `CHAGELOG.md` is not edited by this port; merged changes are synchronized mechanically in a separate PR.
+`make smoke` was not run because it purges Docker volumes on the shared host. The current `CHANGELOG.md` is not edited by this port; merged changes are synchronized mechanically in a separate PR.

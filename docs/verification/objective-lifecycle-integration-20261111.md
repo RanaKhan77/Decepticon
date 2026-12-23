@@ -64,4 +64,4 @@ SaaS final latest-source cohort still needs the new SDK extra in its strict
 sibling-dependency verifier and coherent public-API consumption, selected-image
 and historical-checkpoint/native E2B/desktop/API release gates.
 
-[CHAGELOG.md](../../CHAGELOG.md)
+[CHANGELOG.md](../../CHANGELOG.md)

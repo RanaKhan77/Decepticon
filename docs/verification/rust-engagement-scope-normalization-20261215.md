@@ -14,7 +14,7 @@ check empty and non-ASCII input and URL versus bare IPv6 deduplication.
 
 On 2026-12-16, PR #1376 was refreshed against `origin/main`
 `58e84a9e9dc95952967e55d17a0b477c3c56263b`. The stale agent policy and
-hand-edited `CHAGELOG.md` diff were removed; current main's generated-history
+hand-edited `CHANGELOG.md` diff were removed; current main's generated-history
 policy is preserved. The functional Rust source is unchanged.
 
 ## Local results
@@ -43,7 +43,7 @@ current main `30b09daef5313bb98623d89965c5d8a6335b9aaa`. The exact combined
 source was checked again: the three Rust scope tests passed (461 filtered),
 the uncached Go engagement test passed, the Python RoE builder suite passed
 29 tests, and Rust Clippy `--lib -- -D warnings` passed. The branch has no
-`AGENTS.md` or `CHAGELOG.md` diff against main.
+`AGENTS.md` or `CHANGELOG.md` diff against main.
 
 The local `uv` version also warned that it could not parse the repository's
 `exclude-dependencies` setting; it still ran the selected tests. These checks

@@ -320,7 +320,7 @@ guarded daemon health all succeed.
 - no sandbox retirement or deletion;
 - no desktop/TUI rendering;
 - no legacy local-binding removal in this unit;
-- no `CHAGELOG.md` edit in the feature PR.
+- no `CHANGELOG.md` edit in the feature PR.
 
 ## Stale PR mapping
 

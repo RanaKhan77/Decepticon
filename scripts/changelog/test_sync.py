@@ -26,7 +26,7 @@ def row(number, merged="2026-12-16T12:00:00Z", title="Fix [scope]", labels=()):
 def test_before_qualification_requires_clean_history(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    history = tmp_path / "CHAGELOG.md"
+    history = tmp_path / "CHANGELOG.md"
     original = "## [Unreleased]\n\n- Proposed work ([PR #2](url)).\n"
     history.write_text(original)
     source = tmp_path / "merged.json"

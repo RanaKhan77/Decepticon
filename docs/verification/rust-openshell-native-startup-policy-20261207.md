@@ -63,7 +63,7 @@ this is not a v3.0.0 release.
 
 - On current main `75e3f1ddf7b928fa3d05ddd511999d7600badfc8`, a clean
   verification worktree merged this PR branch without rewriting it. Only
-  `CHAGELOG.md` conflicted; both entries were retained. Rustfmt, entrypoint
+  `CHANGELOG.md` conflicted; both entries were retained. Rustfmt, entrypoint
   shell syntax, and `git diff --check` pass. Source review found a fail-open
   helper path when the compiled policy lacks `process`; the candidate now
   rejects that state and tests it directly. Cargo and Clippy were pending

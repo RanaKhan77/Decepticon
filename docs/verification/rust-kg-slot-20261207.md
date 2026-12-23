@@ -81,7 +81,7 @@ owns the image and end-to-end API gate after this source unit is integrated.
 
 On 2026-12-08, the branch merged main `b7af821d` (model output-cap parity)
 in commit `5dd26294`. The KG server and model factory changes merged without
-a source conflict; only `CHAGELOG.md` required a resolution. Rustfmt and diff
+a source conflict; only `CHANGELOG.md` required a resolution. Rustfmt and diff
 checks pass on this head. The shared build policy now admits work with at
 least 5 GiB free on C:. At branch head `168505ac`, seven KG context tests
 passed and one disposable Neo4j test was ignored. Locked
@@ -99,7 +99,7 @@ or qualify a release.
 ## Latest main source integration (2026-12-08)
 
 Merged remote main `75e3f1ddf7b928fa3d05ddd511999d7600badfc8`
-into the clean #1300 task branch without force push. Only `CHAGELOG.md`
+into the clean #1300 task branch without force push. Only `CHANGELOG.md`
 conflicted; the proposed KG entry and newer merged history were retained.
 On combined code head `7e40f685`, Rustfmt, locked Cargo metadata without
 builds, and `git diff --check` passed. Earlier Cargo and Clippy results
@@ -114,7 +114,7 @@ unmeasured. This PR remains a draft.
 
 Merged remote main `2248489db3db1be6f77829a77600186c860e3000`
 without rewriting branch history. The merge keeps both the KG role middleware
-and the newly merged budget middleware; `CHAGELOG.md` retains the unique KG
+and the newly merged budget middleware; `CHANGELOG.md` retains the unique KG
 entry and main history. The bridge's 8 MiB ceiling was the root cause of the
 16 MiB `kg_ingest` contract gap. The route-specific 24 MiB response ceiling
 now accommodates a 16 MiB base64 artifact and bounded JSON envelope while
@@ -186,7 +186,7 @@ transfer larger than six MiB was still required.
 
 Merged current main `89716805735cc784adbefa69a18a1d4c5486b850` into
 the #1300 task branch without rewriting its history. The merge resolved only
-`CHAGELOG.md`, preserving the proposed KG entry and the merged OpenShell
+`CHANGELOG.md`, preserving the proposed KG entry and the merged OpenShell
 entry. The combined source passed the locked serial all-targets Rust suite:
 415 library cases with no failures, plus the binary and integration targets.
 The new opt-in live tests were run separately after that suite.

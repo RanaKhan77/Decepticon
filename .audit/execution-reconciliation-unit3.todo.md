@@ -23,4 +23,4 @@
 - [ ] Run independent correctness and no-comments review at the exact head.
 - [ ] Open a ready Entire-linked PR with measured evidence.
 - [ ] Babysit exact-head hosted status without treating queued jobs as passed.
-- [ ] Ship only the reviewed head, confirm remote main, then sync CHAGELOG.
+- [ ] Ship only the reviewed head, confirm remote main, then sync CHANGELOG.

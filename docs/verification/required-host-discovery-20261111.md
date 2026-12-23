@@ -61,4 +61,4 @@ before SaaS/Desktop adoption. GitHub Actions have not run for this correction;
 no hosted CI success or protection override is claimed.
 
 See [host integration contract](../design/host-integration.md) and
-[CHAGELOG.md](../../CHAGELOG.md).
+[CHANGELOG.md](../../CHANGELOG.md).

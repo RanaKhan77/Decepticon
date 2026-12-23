@@ -118,7 +118,7 @@ or live OpenShell rerun was performed after this merge; C: free space was
 about 7.43 GiB, below the shared focused and full-build admission thresholds.
 
 On 2026-12-08, branch commit `3972d25f` merged main `b7af821d` with only
-`CHAGELOG.md` in conflict. The current code head passed two focused
+`CHANGELOG.md` in conflict. The current code head passed two focused
 `sandbox::public_web::tests`; the live OpenShell search test was ignored
 because it needs a gateway and a sandbox image containing the Rust web
 binary. Rustfmt and diff check passed. The shared build policy was changed
@@ -138,7 +138,7 @@ remain unmeasured, so this PR is still a draft.
 
 A clean verification worktree merged PR #1257 with remote main
 `75e3f1ddf7b928fa3d05ddd511999d7600badfc8` without rewriting history.
-Only `CHAGELOG.md` conflicted; the newer merged entries and the proposed
+Only `CHANGELOG.md` conflicted; the newer merged entries and the proposed
 public-web entry were retained. The combined source passed
 `cargo +1.100 fmt --all -- --check` and `git diff --check`.
 
@@ -149,7 +149,7 @@ live OpenShell search/fetch remain unmeasured. The PR remains a draft.
 ## Latest main and Rust checks (2026-12-13)
 
 Branch merge `11364fc0` incorporates `main` at `f51d7a89` without rewriting
-the PR branch. The `CHAGELOG.md` conflict kept both the public-web proposal and
+the PR branch. The `CHANGELOG.md` conflict kept both the public-web proposal and
 the newer main entry. The `web.rs` conflict arose because main still had an
 inline test module while this branch moved web tests to `web/tests.rs`. The
 merged source keeps the separate public-web executor and adds a regression

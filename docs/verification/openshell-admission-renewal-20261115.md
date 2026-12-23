@@ -56,4 +56,4 @@ required Ruff/format/errors-only type gates against that already frozen setup.
 
 These are source/contract and owned concurrency checks. They do not establish
 live Gateway/kernel enforcement, complete hosted runtime operation or an OSS
-release. The single root [CHAGELOG.md](../../CHAGELOG.md) records PR/release state.
+release. The single root [CHANGELOG.md](../../CHANGELOG.md) records PR/release state.

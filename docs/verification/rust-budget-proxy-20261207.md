@@ -32,7 +32,7 @@ mock `/spend/tags` returns HTTP 500.
 
 The branch first merged `main` at `69fd2b05` in commit `78f4837c`, then
 merged `main` at `299db997` in commit `2228b424`. The second merge conflicted
-only in `CHAGELOG.md`; the budget proposal and merged runtime-status/CLI
+only in `CHANGELOG.md`; the budget proposal and merged runtime-status/CLI
 entries were preserved. The first isolated Cargo attempt exposed five tests
 calling `Graph::invoke` without `Arc<Graph>`. After fixing them, the six
 proxy-specific tests passed. On the second merged source, locked offline
@@ -47,7 +47,7 @@ establish v3.0.0 parity.
 
 On 2026-12-08, the branch merged main `b7af821d` (model output-cap parity)
 in commit `a40de25d`. The budget server wiring and model factory changes
-merged without a source conflict; only `CHAGELOG.md` required a resolution.
+merged without a source conflict; only `CHANGELOG.md` required a resolution.
 The shared build policy now admits work with at least 5 GiB free on C:.
 At branch head `78c826cf`, the six proxy tests passed. Locked
 `cargo +1.100 test --all-targets -- --test-threads=1`, all-targets Clippy
@@ -60,7 +60,7 @@ Docker image remain unmeasured.
 ## Latest main source integration (2026-12-08)
 
 Merged remote main `75e3f1ddf7b928fa3d05ddd511999d7600badfc8`
-into the clean #1298 task branch without force push. Only `CHAGELOG.md`
+into the clean #1298 task branch without force push. Only `CHANGELOG.md`
 conflicted; the proposed budget entry and newer merged history were kept.
 On combined code head `a83cc458`, Rustfmt, locked Cargo metadata without
 dependency builds, and `git diff --check` passed. Earlier Cargo and Clippy

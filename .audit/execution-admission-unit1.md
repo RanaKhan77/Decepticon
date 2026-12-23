@@ -4,7 +4,7 @@
 
 Base: `main@5c02284eb3074067c5ef06eb6028d3f5b72d7baa`
 
-This unit adds WorkStore schema v6. It records one immutable `ExecutionIntent` and one mutable `SandboxReconciliation` seed in the same SQLite transaction, and creates the empty immutable `sandbox_bindings` receipt ledger required by the accepted architecture. It does not call OpenShell, expose an HTTP route, create a Quantum run, or edit `CHAGELOG.md`.
+This unit adds WorkStore schema v6. It records one immutable `ExecutionIntent` and one mutable `SandboxReconciliation` seed in the same SQLite transaction, and creates the empty immutable `sandbox_bindings` receipt ledger required by the accepted architecture. It does not call OpenShell, expose an HTTP route, create a Quantum run, or edit `CHANGELOG.md`.
 
 ## Data shape
 

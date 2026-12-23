@@ -1,4 +1,4 @@
-M	CHAGELOG.md
+M	CHANGELOG.md
 M	Makefile
 M	clients/cli/src/commands/blue.ts
 M	clients/cli/src/commands/mode.test.ts

@@ -52,4 +52,4 @@ format output is not the required locked-tool gate. No unrelated files changed.
 This qualifies context restoration and the UID boundary. It does not qualify a
 live Gateway, complete hosted runtime, package publication or production release.
 No version bump, deployment or hosted CI success is claimed. The single root
-[CHAGELOG.md](../../CHAGELOG.md) records PR/release state.
+[CHANGELOG.md](../../CHANGELOG.md) records PR/release state.

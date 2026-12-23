@@ -13,7 +13,7 @@ claim or run an agent, publish RoE, or create an OpenShell sandbox.
 | `6d05b3b4` | Replaced its v0 backfill test with v0 and v1 integration migrations against the current store and a reopen check. |
 | `96141201` | Carried the one-turn page bound for 1 MiB escaped messages into the private service contract. The old React pagination and stdio changes remain pending with the desktop bridge. |
 
-No old `CHAGELOG.md` entry was copied. The normal generator will append this
+No old `CHANGELOG.md` entry was copied. The normal generator will append this
 merged PR in a later dedicated sync PR.
 
 ## Local measurements

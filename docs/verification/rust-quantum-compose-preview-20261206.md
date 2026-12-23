@@ -177,7 +177,7 @@ new large builds while Windows C: free space was below the then configured
 
 A clean verification worktree merged PR #1260 with remote main
 `75e3f1ddf7b928fa3d05ddd511999d7600badfc8` without rewriting history.
-Only `CHAGELOG.md` conflicted; the proposed preview entry and newer merged
+Only `CHANGELOG.md` conflicted; the proposed preview entry and newer merged
 entries were retained. On the combined source, Docker Compose rendered the
 base plus Quantum overlay with a disposable `.env` copied from `.env.example`.
 The JSON output confirmed UID:GID `1000:1000`, the chosen `zai/glm-5.3`
@@ -218,7 +218,7 @@ real model run, and OpenShell workload were pending. Earlier sections preserve
 the status measured on their dates.
 
 Branch merge `bc01fb2a` incorporated remote main `d7407409`, including the
-dedicated Rust public-web image. The only source conflict was `CHAGELOG.md`:
+dedicated Rust public-web image. The only source conflict was `CHANGELOG.md`:
 the proposed preview entry and newer merged entries were both retained, while
 the already merged #1323 cache entry was taken from main. Rustfmt and a fresh
 Compose v5.3.1 render passed with synthetic model settings and UID:GID

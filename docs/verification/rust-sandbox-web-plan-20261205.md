@@ -61,7 +61,7 @@ standalone planner library; no live HTTP, browser or UI behavior is claimed.
 
 The planner branch now includes the verified cookie bridge and reporting
 prerequisites from #1225 and #1226, with #1226 as its PR base. The merge
-retained the planner and reporting README and `CHAGELOG.md` entries; the
+retained the planner and reporting README and `CHANGELOG.md` entries; the
 `fetch_chain.py` and planner fixture hashes above are unchanged. The merged
 worktree passed 58 Rust 1.100 all-targets tests, all-targets Clippy with
 warnings denied, format and diff checks. The Python 3.13 sandbox-web suite
@@ -76,7 +76,7 @@ After #1226 merged, the branch was rebased onto main commit
 fixture and test diff, excluding the two integration documents, remained
 byte-identical to the independently reviewed original branch diff (SHA-256
 `cef265136063b2e8d3a79d4df737916cdaa274a42b78f430b8bf5dc399e8b51f`).
-An independent read-only review confirmed that the README and `CHAGELOG.md`
+An independent read-only review confirmed that the README and `CHANGELOG.md`
 conflict resolution preserved the merged reporting and cookie-scope content.
 Rust 1.100 all-target tests passed 59/59 (36 library, five learning, one
 planner, three reporting, five session pool, nine transport). All-target

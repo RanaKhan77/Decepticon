@@ -99,7 +99,7 @@ rerun when C: reaches the shared 10 GiB threshold; the current-source image
 and CLI/TUI flow still require the 25 GiB image gate.
 
 On 2026-12-08, branch commit `e515071d` merged main `299db997` with only
-`CHAGELOG.md` in conflict; both the OpsControl proposal and newer main
+`CHANGELOG.md` in conflict; both the OpsControl proposal and newer main
 history were retained. The focused OpsControl tests passed 3/3 with one
 live-daemon test ignored. A parallel full run passed 356 library tests but
 failed the unrelated `references::hydrate` cache invalidation test: the
@@ -128,7 +128,7 @@ independent test-isolation fix.
 
 Merged remote main `75e3f1ddf7b928fa3d05ddd511999d7600badfc8`
 into the existing clean #1259 task branch without rewriting history. Only
-`CHAGELOG.md` conflicted; the proposed OpsControl entry and newer merged
+`CHANGELOG.md` conflicted; the proposed OpsControl entry and newer merged
 history were retained. On combined code head `5992836d`, Rustfmt, locked
 Cargo metadata without dependency builds, and `git diff --check` passed.
 The previous Rust test and Clippy results predate this merge.

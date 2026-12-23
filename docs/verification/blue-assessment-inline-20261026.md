@@ -106,7 +106,7 @@ agent retry behavior.)
 ## Scope notes
 
 - No release, version bump or SaaS change is included; the change rides the
-  open PR #1102 as a proposed Unreleased entry in `CHAGELOG.md`.
+  open PR #1102 as a proposed Unreleased entry in `CHANGELOG.md`.
 - The Korean locale branch of Blue notifications predates this change and is
   left as-is; the default (`DECEPTICON_LANGUAGE=en`, unset in this environment)
   is English, and the autonomous monitor output is now pinned to English.
